@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 # ============================================================
-#  NEXCORE WebRecon v1.0
-#  by NEXCORE IT Solutions | Cancun, Mexico
+#  WebRecon v1.0
 #  Solo uso etico. Unicamente en objetivos autorizados.
 # ============================================================
 
@@ -20,9 +19,9 @@ class C:
 def banner():
     print(f"""
 {C.GREEN}{C.BOLD}
-  NEXCORE WebRecon v1.0
+  WebRecon v1.0
 {C.CYAN}  Herramienta de Reconocimiento Web para Pentesting
-{C.GRAY}  Solo uso etico y autorizado | NEXCORE IT Solutions | Cancun MX
+{C.GRAY}  CharlyDev777
 {C.RESET}""")
 
 def section(t): print(f"\n{C.GREEN}{'─'*62}{C.RESET}\n{C.BOLD}{C.WHITE}  {t}{C.RESET}\n{C.GREEN}{'─'*62}{C.RESET}")
@@ -370,7 +369,7 @@ def run(url_input):
     module_fingerprint(url,host,R)
     if R.get("ip"): module_portscan(R["ip"],R)
     module_summary(R,host)
-    print(f"\n{C.GREEN}{'='*62}{C.RESET}\n{C.BOLD}{C.WHITE}  Escaneo completado · NEXCORE WebRecon{C.RESET}\n{C.GREEN}{'='*62}{C.RESET}\n")
+    print(f"\n{C.GREEN}{'='*62}{C.RESET}\n{C.BOLD}{C.WHITE}  Escaneo completado · WebRecon{C.RESET}\n{C.GREEN}{'='*62}{C.RESET}\n")
 
 if __name__=="__main__":
     if len(sys.argv)<2:
