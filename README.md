@@ -33,7 +33,7 @@
 
 **WebRecon** es un script de reconocimiento pasivo/activo diseñado para la fase de *information gathering* en auditorías de seguridad web. Ejecuta **10 módulos en secuencia**, construye un perfil completo del objetivo y exporta todo en JSON.
 
-Portable, ligero y ejecutable en cualquier entorno con Python 3 — sin `pip install`, sin configuración.
+Portable, ligero y ejecutable en cualquier entorno con Python 3 
 
 ---
 
@@ -95,31 +95,30 @@ Portable, ligero y ejecutable en cualquier entorno con Python 3 — sin `pip ins
 ## ⚡ Instalación
 
 ```bash
-git clone https://github.com/usuario/webrecon.git
-cd webrecon
+git clone https://github.com/Charlydev777/Web_Recon.git
+cd Web_Recon
 ```
 
-> No requiere `pip install`. Solo Python 3.6+.
 
 ---
 
 ## 🚀 Uso
 
 ```bash
-python webrecon.py <url_o_dominio>
+python recon.py <url_o_dominio>
 ```
 
 **Ejemplos:**
 
 ```bash
 # Dominio simple
-python webrecon.py ejemplo.com
+python recon.py ejemplo.com
 
 # URL completa
-python webrecon.py https://tienda.ejemplo.com
+python recon.py https://tienda.ejemplo.com
 
 # IP directa
-python webrecon.py 192.168.1.1
+python recon.py 192.168.1.1
 ```
 
 ---
